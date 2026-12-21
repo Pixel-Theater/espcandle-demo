@@ -99,7 +99,7 @@ With Top Board set right, in Custom, White enabled:
 |---|---|---|---|
 | v1.3 | both whites faintly lit (no dead zone at the bottom of the slider) | about as bright as a v1.4 top at 100 % | If one white stays dark at 1–3 %, raise `white_v13_min_power` a little for that candle |
 | v1.4 | faint | as before this change (40 % cap) | — |
-| v1.6 | faint, smooth steps from 1 % up | about as bright as a v1.4 top at 100 % | Voltage across R4 and R5 at 100 %: about 0.9 V (≈ 50 mA) |
+| v1.6 | faint, smooth steps from 1 % up | about as bright as a v1.4 top at 100 % | Voltage across R4 and R5 at 100 %: about 0.8 V (≈ 48 mA; 0.79 V across R4 on the first v1.6 stack, espcandle-pcb PRODUCTION.md, 2026-12-10) |
 
 Then run **Candle** on each top next to a v1.4 candle: the flame should look about as bright. The v1.6 match rests on an estimate of its LEDs' light per mA; if it is clearly brighter or dimmer, adjust `white_v16_max_power` and note the measurement in the CHANGELOG.
 
